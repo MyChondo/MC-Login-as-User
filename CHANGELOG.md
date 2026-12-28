@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+## 1.0.6
+
+### Fixed
+- Update notifications work again after the repository moved to the MyChondo organization on GitHub. `checkVersionUrl` is now `https://mychondo.github.io/MC-Login-as-User/`. GitHub does not redirect the old Pages address, so versions installed with the old address show no new-version notice. Install this version once by hand; later notices then work.
+
 ## 1.0.5
 
 ### Added
