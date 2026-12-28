@@ -6,7 +6,7 @@
 
 English · [Українська](README.uk.md)
 
-Version **1.0.5** · EspoCRM **≥ 10.0.0** · PHP **≥ 8.3** · AGPL-3.0
+EspoCRM **≥ 10.0.0** · PHP **≥ 8.3** · AGPL-3.0
 
 ## What it does
 
